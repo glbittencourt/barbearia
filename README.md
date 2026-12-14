@@ -17,7 +17,7 @@ Site de agendamento mobile-first para barbearia, ideal para usar como **link na 
 - Cards de serviços com preços
 - Modal de 4 etapas:
   1. Selecionar data (próximos 7 dias)
-  2. Selecionar barbeiro (Yuri, Danrlei, Lucas, Paucka)
+  2. Selecionar barbeiro (João, Antônio, Lucas, Carlos)
   3. Selecionar horário disponível (09h–18h, intervalos de 30 min)
   4. Dados do cliente + resumo
 - Salva no Supabase e abre WhatsApp com mensagem pré-preenchida
@@ -114,7 +114,7 @@ Edite `src/app/layout.tsx` (metadata) e `src/app/page.tsx` (header).
 Edite `src/lib/constants.ts`:
 ```ts
 export const BARBEIROS = [
-  { nome: 'Yuri', avatar: '/avatars/yuri.png' },
+  { nome: 'João', avatar: '/avatars/joao.png' },
   // adicione ou remova...
 ]
 ```

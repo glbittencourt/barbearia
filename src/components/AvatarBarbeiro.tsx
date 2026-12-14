@@ -6,10 +6,10 @@ interface AvatarBarbeiroProps {
 }
 
 const CORES: Record<string, string> = {
-  Yuri: '#7c1c2e',
-  Danrlei: '#2d5c6e',
+  'João': '#7c1c2e',
+  'Antônio': '#2d5c6e',
   Lucas: '#4a6b3a',
-  Paucka: '#6b4a2d',
+  Carlos: '#6b4a2d',
 }
 
 export function AvatarBarbeiro({ nome, size = 64 }: AvatarBarbeiroProps) {

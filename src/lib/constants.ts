@@ -8,10 +8,10 @@ export const SERVICOS = [
 ]
 
 export const BARBEIROS = [
-  { nome: 'Yuri', avatar: '/avatars/yuri.png' },
-  { nome: 'Danrlei', avatar: '/avatars/danrlei.png' },
+  { nome: 'João', avatar: '/avatars/joao.png' },
+  { nome: 'Antônio', avatar: '/avatars/antonio.png' },
   { nome: 'Lucas', avatar: '/avatars/lucas.png' },
-  { nome: 'Paucka', avatar: '/avatars/paucka.png' },
+  { nome: 'Carlos', avatar: '/avatars/carlos.png' },
 ]
 
 export const HORARIO_INICIO = 9
